@@ -1,0 +1,26 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# Django backend
+healthcaresystem/healthcare/
+healthcaresystem/backend/.env
+healthcaresystem/backend/db.sqlite3
+healthcaresystem/backend/__pycache__/
+healthcaresystem/backend/**/__pycache__/
+healthcaresystem/backend/**/*.py[cod]
+
+# General Python
+**/venv/
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+
+# Environment files
+.env
+.env.*
+
+# General
+.DS_Store
